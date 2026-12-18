@@ -111,6 +111,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3665-twisted-mirror-path-count) |
@@ -131,6 +132,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1991-find-the-middle-index-in-array) |
 | [2256-minimum-average-difference](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Array
 |  |
 | ------- |
@@ -157,6 +159,7 @@
 | [2747-count-zero-request-servers](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2747-count-zero-request-servers) |
 | [2855-minimum-right-shifts-to-sort-the-array](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2855-minimum-right-shifts-to-sort-the-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3525-find-x-value-of-array-ii) |
@@ -380,4 +383,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0005-longest-palindromic-substring) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
