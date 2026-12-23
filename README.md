@@ -14,6 +14,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2262-total-appeal-of-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2351-first-letter-to-appear-twice) |
 | [2747-count-zero-request-servers](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -40,6 +41,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2262-total-appeal-of-a-string) |
 | [2299-strong-password-checker-ii](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2299-strong-password-checker-ii) |
 | [2351-first-letter-to-appear-twice](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2409-count-days-spent-together) |
@@ -112,6 +114,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
