@@ -71,6 +71,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0011-container-with-most-water) |
+| [0088-merge-sorted-array](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0189-rotate-array) |
@@ -144,6 +145,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0011-container-with-most-water) |
+| [0088-merge-sorted-array](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0283-move-zeroes) |
@@ -251,6 +253,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/1385-find-the-distance-value-between-two-arrays) |
