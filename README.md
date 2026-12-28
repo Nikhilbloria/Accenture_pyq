@@ -141,6 +141,7 @@
 | [2256-minimum-average-difference](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Array
 |  |
 | ------- |
@@ -182,6 +183,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
