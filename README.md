@@ -56,6 +56,7 @@
 | ------- |
 | [0371-sum-of-two-integers](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0371-sum-of-two-integers) |
 | [2351-first-letter-to-appear-twice](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2351-first-letter-to-appear-twice) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -122,6 +123,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -174,6 +176,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3665-twisted-mirror-path-count) |
@@ -382,6 +385,7 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/2076-process-restricted-friend-requests) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -404,4 +408,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/0319-bulb-switcher) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nikhilbloria/Accenture_pyq/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
